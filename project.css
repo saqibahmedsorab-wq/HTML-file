@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #0077b6);
+    background-size: 400% 400%;
+    animation: bgAnimation 12s ease infinite;
+    color: white;
+}
+
+/* Animated Background */
+@keyframes bgAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Fade Animation */
+body {
+    animation: fadeIn 1s ease, bgAnimation 12s ease infinite;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    padding: 25px;
+    font-size: 40px;
+    letter-spacing: 2px;
+    text-shadow: 3px 3px 10px black;
+    animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(45deg, #ff9800, #ff5722);
+    transition: .4s;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .3);
+}
+
+button:hover {
+    transform: translateY(-6px) scale(1.08);
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    box-shadow: 0 12px 25px rgba(0, 255, 255, .6);
+}
+
+/* Search */
+
+/* Search */
+
+.search-box {
+    text-align: center;
+    margin: 30px;
+}
+
+.search-box input {
+    width: 500px;
+    max-width: 90%;
+    height: 45px;
+    border: none;
+    border-radius: 30px;
+    padding-left: 20px;
+    font-size: 18px;
+    outline: none;
+    box-shadow: 0 0 20px rgba(159, 99, 99, 0.2);
+}
+
+.search-box input:focus {
+    box-shadow: 0 0 25px cyan;
+}
+
+/* Blue Search Button */
+.search-box button {
+    margin-left: 10px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(45deg, #007BFF, #0056D2);
+    transition: 0.4s;
+    box-shadow: 0 8px 18px rgba(0, 123, 255, 0.4);
+}
+
+.search-box button:hover {
+    transform: translateY(-6px) scale(1.08);
+    background: linear-gradient(45deg, #00C6FF, #0072FF);
+    box-shadow: 0 12px 25px rgba(0, 198, 255, 0.6);
+}
+
+/* Founder Section */
+
+section {
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+}
+
+section div {
+    width: 80%;
+    max-width: 850px;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+    animation: fadeCard 1.2s ease;
+}
+
+@keyframes fadeCard {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin: 20px 0;
+    transition: .5s;
+}
+
+section img:hover {
+    transform: rotate(360deg) scale(1.08);
+    box-shadow: 0 0 30px cyan;
+}
+
+h2 {
+    font-size: 30px;
+    color: #ffd54f;
+}
+
+h3 {
+    margin: 10px;
+    color: #00ffff;
+}
+
+h4,
+p {
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+/* Links */
+
+a {
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+a:hover {
+    color: #ffd54f;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    background: rgba(0, 0, 0, .4);
+}
+
+footer a {
+    margin: 0 15px;
+}
+
+/* HR */
+
+hr {
+    width: 90%;
+    margin: 25px auto;
+    border: none;
+    height: 2px;
+    background: rgba(255, 255, 255, .3);
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 220px;
+    }
+
+    section div {
+        width: 95%;
+    }
+
+    section img {
+        width: 150px;
+        height: 150px;
+    }
+}

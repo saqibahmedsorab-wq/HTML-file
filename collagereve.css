@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+
+body {
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #0077b6);
+    background-size: 400% 400%;
+    animation: bgAnimation 12s ease infinite, fadeIn 1.2s ease;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Animated Background */
+
+@keyframes bgAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Fade Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Main Heading */
+
+h1 {
+    font-size: 40px;
+    color: #FFD54F;
+    margin: 20px 0;
+    text-shadow: 3px 3px 10px black;
+    animation: slideDown 1s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sub Heading */
+
+h3 {
+    color: #00FFFF;
+    font-size: 28px;
+    margin: 30px 0 15px;
+    animation: fadeUp 1.2s ease;
+}
+
+/* Faculty Cards */
+
+p {
+    width: 60%;
+    margin: 15px auto;
+    padding: 18px;
+    font-size: 18px;
+    line-height: 1.7;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+    transition: .4s;
+    animation: fadeUp 1.2s ease;
+}
+
+p:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 30px cyan;
+}
+
+/* Fade Up Animation */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Video */
+
+video {
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    border-radius: 20px;
+    border: 5px solid white;
+    margin: 20px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
+    animation: zoomIn 1.5s ease;
+    transition: .5s;
+}
+
+video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 35px cyan;
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Horizontal Line */
+
+hr {
+    width: 85%;
+    margin: 35px auto;
+    border: none;
+    height: 2px;
+    background: rgba(255, 255, 255, .4);
+}
+
+/* Strong Text */
+
+strong {
+    color: #FFD54F;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    p {
+        width: 95%;
+        font-size: 16px;
+    }
+
+    video {
+        width: 100%;
+    }
+}
